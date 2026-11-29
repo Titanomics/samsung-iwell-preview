@@ -2919,3 +2919,13 @@ body .iwell-lang-page > * {
 	background: var(--iwell-ivory);
 	color: var(--iwell-ink);
 }
+
+/* 편집기 미리보기(iwell 자동 블록 — iwell-core EditorBlocks, 2026-11-27): 미리보기가 비는 쪽의 안내 글. 홈페이지에는 나오지 않는다. */
+.iwell-ssr-empty {
+	margin: 0;
+	padding: 8px 12px;
+	border: 1px dashed var(--iwell-line-strong);
+	border-radius: 8px;
+	color: var(--iwell-muted);
+	font-size: 0.8125rem;
+}
